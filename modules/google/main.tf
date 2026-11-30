@@ -103,7 +103,8 @@ locals {
 # privileged runners' nodes; GKE adds kubernetes.io/arch=arm64:NoSchedule
 # to the Arm pool by itself, which the image's arm64 scheduling tolerates.
 module "node_pool" {
-  source   = "git::https://github.com/bitwise-media-group/terraform-google-gke-flux.git//modules/node-pool?ref=1b055339278dec1e76849f58ed0319ded930d829" # v0.1.0
+  source   = "bitwise-media-group/gke-flux/google//modules/node-pool"
+  version  = "0.1.1"
   for_each = local.elected
 
   project  = var.cluster.project
@@ -167,7 +168,8 @@ resource "google_secret_manager_secret_iam_member" "sync" {
 # application module: every name it mints (release application-github-arc,
 # ConfigMap github-arc-vars) is the one the manifests expect.
 module "application" {
-  source = "git::https://github.com/bitwise-media-group/terraform-google-gke-flux.git//modules/application?ref=1b055339278dec1e76849f58ed0319ded930d829" # v0.1.0
+  source  = "bitwise-media-group/gke-flux/google//modules/application"
+  version = "0.1.1"
 
   name    = "github-arc"
   cluster = var.cluster
