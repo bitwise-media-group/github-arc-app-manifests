@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/bitwise-media-group/github-arc-app-manifests/compare/v0.1.0...v0.1.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update bitwise-media-group/github-workflows action to v8.5.1 ([#46](https://github.com/bitwise-media-group/github-arc-app-manifests/issues/46)) ([62f8038](https://github.com/bitwise-media-group/github-arc-app-manifests/commit/62f803872438bd527fa32219292f7ace673c77d5))
+
 ## 0.1.0 (2026-11-30)
 
 
